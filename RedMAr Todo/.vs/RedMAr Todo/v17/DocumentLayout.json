@@ -1,0 +1,526 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\marwa\\Desktop\\My projects Doc\\Todo list\\RedMar\\RedMAr Todo\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{447DBA9F-0397-4E19-8B1E-659AFC05F90E}|RedMAr Todo.csproj|c:\\users\\marwa\\desktop\\my projects doc\\todo list\\redmar\\redmar todo\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{447DBA9F-0397-4E19-8B1E-659AFC05F90E}|RedMAr Todo.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C62DE15A-5293-4364-B5CB-F8ABE48F1CFA}|..\\RedMar_Todo.Tests\\RedMar_Todo.Tests.csproj|c:\\users\\marwa\\desktop\\my projects doc\\todo list\\redmar\\redmar_todo.tests\\controllers\\todocontrollertests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{447DBA9F-0397-4E19-8B1E-659AFC05F90E}|RedMAr Todo.csproj|c:\\users\\marwa\\desktop\\my projects doc\\todo list\\redmar\\redmar todo\\controllers\\todocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{447DBA9F-0397-4E19-8B1E-659AFC05F90E}|RedMAr Todo.csproj|solutionrelative:controllers\\todocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F8991F36-1963-4258-B10F-07E4F048ADA9}|..\\RedMarCore\\RedMarCore.csproj|c:\\users\\marwa\\desktop\\my projects doc\\todo list\\redmar\\redmarcore\\models\\messageresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C62DE15A-5293-4364-B5CB-F8ABE48F1CFA}|..\\RedMar_Todo.Tests\\RedMar_Todo.Tests.csproj|c:\\users\\marwa\\desktop\\my projects doc\\todo list\\redmar\\redmar_todo.tests\\helpers\\todocontrollertestshelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{447DBA9F-0397-4E19-8B1E-659AFC05F90E}|RedMAr Todo.csproj|c:\\users\\marwa\\desktop\\my projects doc\\todo list\\redmar\\redmar todo\\controllers\\basecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{447DBA9F-0397-4E19-8B1E-659AFC05F90E}|RedMAr Todo.csproj|solutionrelative:controllers\\basecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F8991F36-1963-4258-B10F-07E4F048ADA9}|..\\RedMarCore\\RedMarCore.csproj|c:\\users\\marwa\\desktop\\my projects doc\\todo list\\redmar\\redmarcore\\models\\taskupdatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F8991F36-1963-4258-B10F-07E4F048ADA9}|..\\RedMarCore\\RedMarCore.csproj|c:\\users\\marwa\\desktop\\my projects doc\\todo list\\redmar\\redmarcore\\models\\taskresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F8991F36-1963-4258-B10F-07E4F048ADA9}|..\\RedMarCore\\RedMarCore.csproj|c:\\users\\marwa\\desktop\\my projects doc\\todo list\\redmar\\redmarcore\\models\\taskcreatedt.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F8991F36-1963-4258-B10F-07E4F048ADA9}|..\\RedMarCore\\RedMarCore.csproj|c:\\users\\marwa\\desktop\\my projects doc\\todo list\\redmar\\redmarcore\\models\\task.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F8991F36-1963-4258-B10F-07E4F048ADA9}|..\\RedMarCore\\RedMarCore.csproj|c:\\users\\marwa\\desktop\\my projects doc\\todo list\\redmar\\redmarcore\\data\\rtodocontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{447DBA9F-0397-4E19-8B1E-659AFC05F90E}|RedMAr Todo.csproj|c:\\users\\marwa\\desktop\\my projects doc\\todo list\\redmar\\redmar todo\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{447DBA9F-0397-4E19-8B1E-659AFC05F90E}|RedMAr Todo.csproj|solutionrelative:services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{447DBA9F-0397-4E19-8B1E-659AFC05F90E}|RedMAr Todo.csproj|c:\\users\\marwa\\desktop\\my projects doc\\todo list\\redmar\\redmar todo\\controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{447DBA9F-0397-4E19-8B1E-659AFC05F90E}|RedMAr Todo.csproj|solutionrelative:controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C62DE15A-5293-4364-B5CB-F8ABE48F1CFA}|..\\RedMar_Todo.Tests\\RedMar_Todo.Tests.csproj|c:\\users\\marwa\\desktop\\my projects doc\\todo list\\redmar\\redmar_todo.tests\\redmar_todo.tests.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C62DE15A-5293-4364-B5CB-F8ABE48F1CFA}|..\\RedMar_Todo.Tests\\RedMar_Todo.Tests.csproj|c:\\users\\marwa\\desktop\\my projects doc\\todo list\\redmar\\redmar_todo.tests\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{447DBA9F-0397-4E19-8B1E-659AFC05F90E}|RedMAr Todo.csproj|c:\\users\\marwa\\desktop\\my projects doc\\todo list\\redmar\\redmar todo\\redmar todo.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{447DBA9F-0397-4E19-8B1E-659AFC05F90E}|RedMAr Todo.csproj|solutionrelative:redmar todo.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F8991F36-1963-4258-B10F-07E4F048ADA9}|..\\RedMarCore\\RedMarCore.csproj|c:\\users\\marwa\\desktop\\my projects doc\\todo list\\redmar\\redmarcore\\redmarcore.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F8991F36-1963-4258-B10F-07E4F048ADA9}|..\\RedMarCore\\RedMarCore.csproj|c:\\users\\marwa\\desktop\\my projects doc\\todo list\\redmar\\redmarcore\\viewmodels\\accountmodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{447DBA9F-0397-4E19-8B1E-659AFC05F90E}|RedMAr Todo.csproj|c:\\users\\marwa\\desktop\\my projects doc\\todo list\\redmar\\redmar todo\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{447DBA9F-0397-4E19-8B1E-659AFC05F90E}|RedMAr Todo.csproj|solutionrelative:controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{447DBA9F-0397-4E19-8B1E-659AFC05F90E}|RedMAr Todo.csproj|c:\\users\\marwa\\desktop\\my projects doc\\todo list\\redmar\\redmar todo\\services\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{447DBA9F-0397-4E19-8B1E-659AFC05F90E}|RedMAr Todo.csproj|solutionrelative:services\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{447DBA9F-0397-4E19-8B1E-659AFC05F90E}|RedMAr Todo.csproj|c:\\users\\marwa\\desktop\\my projects doc\\todo list\\redmar\\redmar todo\\models\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{447DBA9F-0397-4E19-8B1E-659AFC05F90E}|RedMAr Todo.csproj|solutionrelative:models\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{447DBA9F-0397-4E19-8B1E-659AFC05F90E}|RedMAr Todo.csproj|c:\\users\\marwa\\desktop\\my projects doc\\todo list\\redmar\\redmar todo\\models\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{447DBA9F-0397-4E19-8B1E-659AFC05F90E}|RedMAr Todo.csproj|solutionrelative:models\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{447DBA9F-0397-4E19-8B1E-659AFC05F90E}|RedMAr Todo.csproj|c:\\users\\marwa\\desktop\\my projects doc\\todo list\\redmar\\redmar todo\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{447DBA9F-0397-4E19-8B1E-659AFC05F90E}|RedMAr Todo.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{447DBA9F-0397-4E19-8B1E-659AFC05F90E}|RedMAr Todo.csproj|c:\\users\\marwa\\desktop\\my projects doc\\todo list\\redmar\\redmar todo\\helpers\\jwt.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{447DBA9F-0397-4E19-8B1E-659AFC05F90E}|RedMAr Todo.csproj|solutionrelative:helpers\\jwt.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{447DBA9F-0397-4E19-8B1E-659AFC05F90E}|RedMAr Todo.csproj|c:\\users\\marwa\\desktop\\my projects doc\\todo list\\redmar\\redmar todo\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{447DBA9F-0397-4E19-8B1E-659AFC05F90E}|RedMAr Todo.csproj|solutionrelative:controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{447DBA9F-0397-4E19-8B1E-659AFC05F90E}|RedMAr Todo.csproj|c:\\users\\marwa\\desktop\\my projects doc\\todo list\\redmar\\redmar todo\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{447DBA9F-0397-4E19-8B1E-659AFC05F90E}|RedMAr Todo.csproj|solutionrelative:controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{447DBA9F-0397-4E19-8B1E-659AFC05F90E}|RedMAr Todo.csproj|c:\\users\\marwa\\desktop\\my projects doc\\todo list\\redmar\\redmar todo\\migrations\\20250804144405_initialmigration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{447DBA9F-0397-4E19-8B1E-659AFC05F90E}|RedMAr Todo.csproj|solutionrelative:migrations\\20250804144405_initialmigration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\marwa\\Desktop\\RedMar\\RedMAr Todo\\Data\\RtodoContext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\marwa\\Desktop\\RedMar\\RedMarCore\\Models\\TaskUpdateDto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\marwa\\Desktop\\RedMar\\RedMarCore\\Models\\Task.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\marwa\\Desktop\\RedMar\\RedMarCore\\Data\\RtodoContext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\marwa\\Desktop\\RedMar\\RedMarCore\\RedMarCore.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\marwa\\Desktop\\RedMar\\RedMarCore\\Class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 110,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 27,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MessageResponseDto.cs",
+              "DocumentMoniker": "C:\\Users\\marwa\\Desktop\\My projects Doc\\Todo list\\RedMar\\RedMarCore\\Models\\MessageResponseDto.cs",
+              "RelativeDocumentMoniker": "..\\RedMarCore\\Models\\MessageResponseDto.cs",
+              "ToolTip": "C:\\Users\\marwa\\Desktop\\My projects Doc\\Todo list\\RedMar\\RedMarCore\\Models\\MessageResponseDto.cs",
+              "RelativeToolTip": "..\\RedMarCore\\Models\\MessageResponseDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-04T19:58:41.861Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "TaskResponseDto.cs",
+              "DocumentMoniker": "C:\\Users\\marwa\\Desktop\\My projects Doc\\Todo list\\RedMar\\RedMarCore\\Models\\TaskResponseDto.cs",
+              "RelativeDocumentMoniker": "..\\RedMarCore\\Models\\TaskResponseDto.cs",
+              "ToolTip": "C:\\Users\\marwa\\Desktop\\My projects Doc\\Todo list\\RedMar\\RedMarCore\\Models\\TaskResponseDto.cs",
+              "RelativeToolTip": "..\\RedMarCore\\Models\\TaskResponseDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-04T16:42:15.947Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "TodoControllerTestsHelper.cs",
+              "DocumentMoniker": "C:\\Users\\marwa\\Desktop\\My projects Doc\\Todo list\\RedMar\\RedMar_Todo.Tests\\Helpers\\TodoControllerTestsHelper.cs",
+              "RelativeDocumentMoniker": "..\\RedMar_Todo.Tests\\Helpers\\TodoControllerTestsHelper.cs",
+              "ToolTip": "C:\\Users\\marwa\\Desktop\\My projects Doc\\Todo list\\RedMar\\RedMar_Todo.Tests\\Helpers\\TodoControllerTestsHelper.cs",
+              "RelativeToolTip": "..\\RedMar_Todo.Tests\\Helpers\\TodoControllerTestsHelper.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAswEUAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-04T15:54:43.704Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "RedMar_Todo.Tests.csproj",
+              "DocumentMoniker": "C:\\Users\\marwa\\Desktop\\My projects Doc\\Todo list\\RedMar\\RedMar_Todo.Tests\\RedMar_Todo.Tests.csproj",
+              "RelativeDocumentMoniker": "..\\RedMar_Todo.Tests\\RedMar_Todo.Tests.csproj",
+              "ToolTip": "C:\\Users\\marwa\\Desktop\\My projects Doc\\Todo list\\RedMar\\RedMar_Todo.Tests\\RedMar_Todo.Tests.csproj",
+              "RelativeToolTip": "..\\RedMar_Todo.Tests\\RedMar_Todo.Tests.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-09-04T15:28:13.897Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "TodoControllerTests.cs",
+              "DocumentMoniker": "C:\\Users\\marwa\\Desktop\\My projects Doc\\Todo list\\RedMar\\RedMar_Todo.Tests\\Controllers\\TodoControllerTests.cs",
+              "RelativeDocumentMoniker": "..\\RedMar_Todo.Tests\\Controllers\\TodoControllerTests.cs",
+              "ToolTip": "C:\\Users\\marwa\\Desktop\\My projects Doc\\Todo list\\RedMar\\RedMar_Todo.Tests\\Controllers\\TodoControllerTests.cs",
+              "RelativeToolTip": "..\\RedMar_Todo.Tests\\Controllers\\TodoControllerTests.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAzwDIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-04T15:22:34.66Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "UnitTest1.cs",
+              "DocumentMoniker": "C:\\Users\\marwa\\Desktop\\My projects Doc\\Todo list\\RedMar\\RedMar_Todo.Tests\\UnitTest1.cs",
+              "RelativeDocumentMoniker": "..\\RedMar_Todo.Tests\\UnitTest1.cs",
+              "ToolTip": "C:\\Users\\marwa\\Desktop\\My projects Doc\\Todo list\\RedMar\\RedMar_Todo.Tests\\UnitTest1.cs",
+              "RelativeToolTip": "..\\RedMar_Todo.Tests\\UnitTest1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-04T15:16:15.47Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "DashboardController.cs",
+              "DocumentMoniker": "C:\\Users\\marwa\\Desktop\\My projects Doc\\Todo list\\RedMar\\RedMAr Todo\\Controllers\\DashboardController.cs",
+              "RelativeDocumentMoniker": "Controllers\\DashboardController.cs",
+              "ToolTip": "C:\\Users\\marwa\\Desktop\\My projects Doc\\Todo list\\RedMar\\RedMAr Todo\\Controllers\\DashboardController.cs",
+              "RelativeToolTip": "Controllers\\DashboardController.cs",
+              "ViewState": "AgIAAGEAAAAAAAAAAAAQwIAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T14:24:04.993Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "UsersController.cs",
+              "DocumentMoniker": "C:\\Users\\marwa\\Desktop\\My projects Doc\\Todo list\\RedMar\\RedMAr Todo\\Controllers\\UsersController.cs",
+              "RelativeDocumentMoniker": "Controllers\\UsersController.cs",
+              "ToolTip": "C:\\Users\\marwa\\Desktop\\My projects Doc\\Todo list\\RedMar\\RedMAr Todo\\Controllers\\UsersController.cs",
+              "RelativeToolTip": "Controllers\\UsersController.cs",
+              "ViewState": "AgIAAHoAAAAAAAAAAAAgwEsAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-16T17:41:46.879Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "TaskCreateDt.cs",
+              "DocumentMoniker": "C:\\Users\\marwa\\Desktop\\My projects Doc\\Todo list\\RedMar\\RedMarCore\\Models\\TaskCreateDt.cs",
+              "RelativeDocumentMoniker": "..\\RedMarCore\\Models\\TaskCreateDt.cs",
+              "ToolTip": "C:\\Users\\marwa\\Desktop\\My projects Doc\\Todo list\\RedMar\\RedMarCore\\Models\\TaskCreateDt.cs",
+              "RelativeToolTip": "..\\RedMarCore\\Models\\TaskCreateDt.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-16T17:13:28.165Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "TaskUpdateDto.cs",
+              "DocumentMoniker": "C:\\Users\\marwa\\Desktop\\My projects Doc\\Todo list\\RedMar\\RedMarCore\\Models\\TaskUpdateDto.cs",
+              "RelativeDocumentMoniker": "..\\RedMarCore\\Models\\TaskUpdateDto.cs",
+              "ToolTip": "C:\\Users\\marwa\\Desktop\\My projects Doc\\Todo list\\RedMar\\RedMarCore\\Models\\TaskUpdateDto.cs",
+              "RelativeToolTip": "..\\RedMarCore\\Models\\TaskUpdateDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-16T16:04:13.632Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Task.cs",
+              "DocumentMoniker": "C:\\Users\\marwa\\Desktop\\My projects Doc\\Todo list\\RedMar\\RedMarCore\\Models\\Task.cs",
+              "RelativeDocumentMoniker": "..\\RedMarCore\\Models\\Task.cs",
+              "ToolTip": "C:\\Users\\marwa\\Desktop\\My projects Doc\\Todo list\\RedMar\\RedMarCore\\Models\\Task.cs",
+              "RelativeToolTip": "..\\RedMarCore\\Models\\Task.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-16T16:02:28.427Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "BaseController.cs",
+              "DocumentMoniker": "C:\\Users\\marwa\\Desktop\\My projects Doc\\Todo list\\RedMar\\RedMAr Todo\\Controllers\\BaseController.cs",
+              "RelativeDocumentMoniker": "Controllers\\BaseController.cs",
+              "ToolTip": "C:\\Users\\marwa\\Desktop\\My projects Doc\\Todo list\\RedMar\\RedMAr Todo\\Controllers\\BaseController.cs",
+              "RelativeToolTip": "Controllers\\BaseController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T16:28:18.682Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Jwt.cs",
+              "DocumentMoniker": "C:\\Users\\marwa\\Desktop\\My projects Doc\\Todo list\\RedMar\\RedMAr Todo\\Helpers\\Jwt.cs",
+              "RelativeDocumentMoniker": "Helpers\\Jwt.cs",
+              "ToolTip": "C:\\Users\\marwa\\Desktop\\My projects Doc\\Todo list\\RedMar\\RedMAr Todo\\Helpers\\Jwt.cs",
+              "RelativeToolTip": "Helpers\\Jwt.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-11T14:19:22.624Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "C:\\Users\\marwa\\Desktop\\My projects Doc\\Todo list\\RedMar\\RedMAr Todo\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "Controllers\\AccountController.cs",
+              "ToolTip": "C:\\Users\\marwa\\Desktop\\My projects Doc\\Todo list\\RedMar\\RedMAr Todo\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "Controllers\\AccountController.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAAwB8AAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-11T13:54:14.463Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "AccountModels.cs",
+              "DocumentMoniker": "C:\\Users\\marwa\\Desktop\\My projects Doc\\Todo list\\RedMar\\RedMarCore\\ViewModels\\AccountModels.cs",
+              "RelativeDocumentMoniker": "..\\RedMarCore\\ViewModels\\AccountModels.cs",
+              "ToolTip": "C:\\Users\\marwa\\Desktop\\My projects Doc\\Todo list\\RedMar\\RedMarCore\\ViewModels\\AccountModels.cs",
+              "RelativeToolTip": "..\\RedMarCore\\ViewModels\\AccountModels.cs",
+              "ViewState": "AgIAAE0AAAAAAAAAAIBQwGIAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-11T13:51:33.206Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "IAuthService.cs",
+              "DocumentMoniker": "C:\\Users\\marwa\\Desktop\\My projects Doc\\Todo list\\RedMar\\RedMAr Todo\\Services\\IAuthService.cs",
+              "RelativeDocumentMoniker": "Services\\IAuthService.cs",
+              "ToolTip": "C:\\Users\\marwa\\Desktop\\My projects Doc\\Todo list\\RedMar\\RedMAr Todo\\Services\\IAuthService.cs",
+              "RelativeToolTip": "Services\\IAuthService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-11T13:36:23.779Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "C:\\Users\\marwa\\Desktop\\My projects Doc\\Todo list\\RedMar\\RedMAr Todo\\Services\\AuthService.cs",
+              "RelativeDocumentMoniker": "Services\\AuthService.cs",
+              "ToolTip": "C:\\Users\\marwa\\Desktop\\My projects Doc\\Todo list\\RedMar\\RedMAr Todo\\Services\\AuthService.cs",
+              "RelativeToolTip": "Services\\AuthService.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAlwHcAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-11T13:28:16.162Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "20250804144405_InitialMigration.cs",
+              "DocumentMoniker": "C:\\Users\\marwa\\Desktop\\My projects Doc\\Todo list\\RedMar\\RedMAr Todo\\Migrations\\20250804144405_InitialMigration.cs",
+              "RelativeDocumentMoniker": "Migrations\\20250804144405_InitialMigration.cs",
+              "ToolTip": "C:\\Users\\marwa\\Desktop\\My projects Doc\\Todo list\\RedMar\\RedMAr Todo\\Migrations\\20250804144405_InitialMigration.cs",
+              "RelativeToolTip": "Migrations\\20250804144405_InitialMigration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T14:44:06.036Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "RtodoContext.cs",
+              "DocumentMoniker": "C:\\Users\\marwa\\Desktop\\My projects Doc\\Todo list\\RedMar\\RedMarCore\\Data\\RtodoContext.cs",
+              "RelativeDocumentMoniker": "..\\RedMarCore\\Data\\RtodoContext.cs",
+              "ToolTip": "C:\\Users\\marwa\\Desktop\\My projects Doc\\Todo list\\RedMar\\RedMarCore\\Data\\RtodoContext.cs",
+              "RelativeToolTip": "..\\RedMarCore\\Data\\RtodoContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T13:57:04.459Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "ApplicationUser.cs",
+              "DocumentMoniker": "C:\\Users\\marwa\\Desktop\\My projects Doc\\Todo list\\RedMar\\RedMAr Todo\\Models\\ApplicationUser.cs",
+              "RelativeDocumentMoniker": "Models\\ApplicationUser.cs",
+              "ToolTip": "C:\\Users\\marwa\\Desktop\\My projects Doc\\Todo list\\RedMar\\RedMAr Todo\\Models\\ApplicationUser.cs",
+              "RelativeToolTip": "Models\\ApplicationUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T13:43:48.801Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\marwa\\Desktop\\My projects Doc\\Todo list\\RedMar\\RedMAr Todo\\Models\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "Models\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\marwa\\Desktop\\My projects Doc\\Todo list\\RedMar\\RedMAr Todo\\Models\\ApplicationDbContext.cs",
+              "RelativeToolTip": "Models\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T13:42:51.554Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "RedMarCore.csproj",
+              "DocumentMoniker": "C:\\Users\\marwa\\Desktop\\My projects Doc\\Todo list\\RedMar\\RedMarCore\\RedMarCore.csproj",
+              "RelativeDocumentMoniker": "..\\RedMarCore\\RedMarCore.csproj",
+              "ToolTip": "C:\\Users\\marwa\\Desktop\\My projects Doc\\Todo list\\RedMar\\RedMarCore\\RedMarCore.csproj",
+              "RelativeToolTip": "..\\RedMarCore\\RedMarCore.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-08-03T16:09:59.13Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "TaskUpdateDto.cs",
+              "DocumentMoniker": "C:\\Users\\marwa\\Desktop\\RedMar\\RedMarCore\\Models\\TaskUpdateDto.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\RedMar\\RedMarCore\\Models\\TaskUpdateDto.cs",
+              "ToolTip": "C:\\Users\\marwa\\Desktop\\RedMar\\RedMarCore\\Models\\TaskUpdateDto.cs",
+              "RelativeToolTip": "..\\..\\..\\..\\RedMar\\RedMarCore\\Models\\TaskUpdateDto.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-14T16:01:55.318Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "TodoController.cs",
+              "DocumentMoniker": "C:\\Users\\marwa\\Desktop\\My projects Doc\\Todo list\\RedMar\\RedMAr Todo\\Controllers\\TodoController.cs",
+              "RelativeDocumentMoniker": "Controllers\\TodoController.cs",
+              "ToolTip": "C:\\Users\\marwa\\Desktop\\My projects Doc\\Todo list\\RedMar\\RedMAr Todo\\Controllers\\TodoController.cs",
+              "RelativeToolTip": "Controllers\\TodoController.cs",
+              "ViewState": "AgIAAJgAAAAAAAAAAAA7wKkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-14T15:40:28.181Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\marwa\\Desktop\\My projects Doc\\Todo list\\RedMar\\RedMAr Todo\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\marwa\\Desktop\\My projects Doc\\Todo list\\RedMar\\RedMAr Todo\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-07-14T15:38:19.612Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "WeatherForecastController.cs",
+              "DocumentMoniker": "C:\\Users\\marwa\\Desktop\\My projects Doc\\Todo list\\RedMar\\RedMAr Todo\\Controllers\\WeatherForecastController.cs",
+              "RelativeDocumentMoniker": "Controllers\\WeatherForecastController.cs",
+              "ToolTip": "C:\\Users\\marwa\\Desktop\\My projects Doc\\Todo list\\RedMar\\RedMAr Todo\\Controllers\\WeatherForecastController.cs",
+              "RelativeToolTip": "Controllers\\WeatherForecastController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-14T15:26:11.341Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Task.cs",
+              "DocumentMoniker": "C:\\Users\\marwa\\Desktop\\RedMar\\RedMarCore\\Models\\Task.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\RedMar\\RedMarCore\\Models\\Task.cs",
+              "ToolTip": "C:\\Users\\marwa\\Desktop\\RedMar\\RedMarCore\\Models\\Task.cs",
+              "RelativeToolTip": "..\\..\\..\\..\\RedMar\\RedMarCore\\Models\\Task.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-14T15:25:53.025Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\marwa\\Desktop\\My projects Doc\\Todo list\\RedMar\\RedMAr Todo\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\marwa\\Desktop\\My projects Doc\\Todo list\\RedMar\\RedMAr Todo\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAGMAAAAAAAAAAAAAAHUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-14T15:25:28.315Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "RtodoContext.cs",
+              "DocumentMoniker": "C:\\Users\\marwa\\Desktop\\RedMar\\RedMarCore\\Data\\RtodoContext.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\RedMar\\RedMarCore\\Data\\RtodoContext.cs",
+              "ToolTip": "C:\\Users\\marwa\\Desktop\\RedMar\\RedMarCore\\Data\\RtodoContext.cs",
+              "RelativeToolTip": "..\\..\\..\\..\\RedMar\\RedMarCore\\Data\\RtodoContext.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-14T15:24:50.115Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "RtodoContext.cs",
+              "DocumentMoniker": "C:\\Users\\marwa\\Desktop\\RedMar\\RedMAr Todo\\Data\\RtodoContext.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\RedMar\\RedMAr Todo\\Data\\RtodoContext.cs",
+              "ToolTip": "C:\\Users\\marwa\\Desktop\\RedMar\\RedMAr Todo\\Data\\RtodoContext.cs",
+              "RelativeToolTip": "..\\..\\..\\..\\RedMar\\RedMAr Todo\\Data\\RtodoContext.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-14T15:17:42.791Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "RedMarCore.csproj",
+              "DocumentMoniker": "C:\\Users\\marwa\\Desktop\\RedMar\\RedMarCore\\RedMarCore.csproj",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\RedMar\\RedMarCore\\RedMarCore.csproj",
+              "ToolTip": "C:\\Users\\marwa\\Desktop\\RedMar\\RedMarCore\\RedMarCore.csproj",
+              "RelativeToolTip": "..\\..\\..\\..\\RedMar\\RedMarCore\\RedMarCore.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-07-14T15:14:12.452Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\Users\\marwa\\Desktop\\RedMar\\RedMarCore\\Class1.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\RedMar\\RedMarCore\\Class1.cs",
+              "ToolTip": "C:\\Users\\marwa\\Desktop\\RedMar\\RedMarCore\\Class1.cs",
+              "RelativeToolTip": "..\\..\\..\\..\\RedMar\\RedMarCore\\Class1.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-14T15:14:02.115Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "RedMAr Todo.csproj",
+              "DocumentMoniker": "C:\\Users\\marwa\\Desktop\\My projects Doc\\Todo list\\RedMar\\RedMAr Todo\\RedMAr Todo.csproj",
+              "RelativeDocumentMoniker": "RedMAr Todo.csproj",
+              "ToolTip": "C:\\Users\\marwa\\Desktop\\My projects Doc\\Todo list\\RedMar\\RedMAr Todo\\RedMAr Todo.csproj",
+              "RelativeToolTip": "RedMAr Todo.csproj",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAiwCUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-07-14T15:11:09.61Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

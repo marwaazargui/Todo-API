@@ -1,0 +1,9 @@
+.vs
+.vscode
+packages
+**/bin
+**/obj
+**/node_modules
+**/dist
+**/Uploads
+**/*.exe
